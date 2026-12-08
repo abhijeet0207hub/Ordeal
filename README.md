@@ -1,7 +1,5 @@
 # Ordeal — Online Examination & Proctoring Platform with Browser-Based Monitoring
 
-**Submitted by:** Abhijeet Singh | **Roll No.:** 2501920100016  
-**Audited Baseline:** `github.com/abhijeet0207hub/Ordeal` (`86d1e38`) + Complete P0–P2 Engineering Implementation
 
 Ordeal is a full-stack online examination and browser-based proctoring platform built with **React 19**, **TypeScript**, **Vite**, **Express**, **TensorFlow.js (`@tensorflow-models/coco-ssd`)**, and **Firebase Authentication & Cloud Firestore**.
 
