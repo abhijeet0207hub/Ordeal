@@ -34,5 +34,3 @@ This implementation resolves every architectural finding, verification item, and
 - **Non-Camera Accessibility Accommodation Mode (`NON_CAMERA_ACCESSIBLE`):** Candidates without a webcam or with accessibility accommodations can complete exams using browser-focus and timer telemetry without false-positive camera penalties.
 - **Snapshot Retention Controls:** Proctors can purge individual JPEG evidence snapshots (`DELETE /api/violations/:id/snapshot`) or purge all stored snapshots (`POST /api/violations/purge-snapshots`) while preserving the audit log.
 
-### 6. Built-In Project Report Viewer & Automated Verification Suite (`ProjectReportModal.tsx`)
-- Click **"Project Report & Verification Suite"** on the Login page or **"Report & Verify"** in the top navigation bar to view the embedded PDF report (`/assets/aistudio/Ordeal_Project_Report__2__b22058fc.pdf`) and execute automated P0–P2 verification tests against the live server (`POST /api/verify-suite`).
